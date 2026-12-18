@@ -1,1 +1,1 @@
-﻿Public pages for the What the Park Android app, served at https://lukkep.github.io/what-the-park-site/. The source of truth is the private app repository: site/ and docs/privacy-policy.md; copy changes here with scripts/publish-site.sh.
+﻿Public pages for the What the Park Android app, served at https://lukkep.github.io/what-the-park-site/. Do not edit here: the source is site/ and docs/privacy-policy.md in the app repository, copied by its 'Publish Play Store pages' workflow.
