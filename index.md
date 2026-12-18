@@ -16,3 +16,4 @@ Aplikacja nie ma kont i nie wysyła danych na serwer wydawcy. Wszystkie dane (au
 ---
 
 What the Park nie jest powiązane z GZDiZ ani Urzędem Miejskim w Gdańsku. Dane stref: © OpenStreetMap contributors (ODbL), GZDiZ Gdańsk, Tristar Open Data.
+
