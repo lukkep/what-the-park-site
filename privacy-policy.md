@@ -2,7 +2,7 @@
 
 **Controller:** the individual developer who publishes What the Park on Google Play. Contact: dzikijezyk5@gmail.com
 **Scope:** the Android app, currently Gdańsk only.
-**Last updated:** 18 December 2026.
+**Last updated:** 19 December 2026.
 
 ## What the app is for
 
@@ -21,15 +21,14 @@ The data is not sold and is not sent to a publisher server. The only third-party
 
 ## Location
 
-Precise location is used to save the parking spot and compare it with a zone. The app reads the position while it is open, and during a drive while its foreground service shows the "watching for parking" notification. That service starts only after the car is detected (its Bluetooth connects or the phone gets into a vehicle) and stops once the parking spot is known. The app does not ask for background location ("Allow all the time").
+Precise location is used to save the parking spot and compare it with a zone. The app reads the position while it is open, and during a drive while its foreground service shows the "watching for parking" notification. That service starts only after the phone connects to the Bluetooth of the car the user selected, and stops once the parking spot is known. The app does not ask for background location ("Allow all the time").
 
 Location is provided by Google Play services (fused location provider). Release builds do not write coordinates to logs.
 
 ## Other permissions
 
 - Bluetooth (connect): read the names of paired devices so the user can pick the car, and recognise when the car connects or disconnects.
-- Physical activity (activity recognition): Google Play services tells the app when the phone gets into or out of a vehicle, so monitoring can start at the start of a drive. The result is used on the phone only and is not stored.
-- Notifications: the parking reminder, the "car detected" prompt and the detection notification.
+- Notifications: the parking reminder, the "drive detected" prompt and the detection notification.
 - Internet: the app downloads
   - zone borders from OpenStreetMap (`api.openstreetmap.org`),
   - map tiles from OpenStreetMap (`tile.openstreetmap.org`); a tile request reveals the map area on screen to the tile server,
