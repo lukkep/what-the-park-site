@@ -30,7 +30,7 @@ Location is provided by Google Play services (fused location provider). Release 
 - Bluetooth (connect): read the names of paired devices so the user can pick the car, and recognise when the car connects or disconnects.
 - Notifications: the parking reminder, the "drive detected" prompt and the detection notification.
 - Internet: the app downloads
-  - zone borders from OpenStreetMap (`api.openstreetmap.org`),
+  - paid-parking zone borders from Gdańsk's official map service run by GZDiZ (`geogdansk.pl`),
   - map tiles from OpenStreetMap (`tile.openstreetmap.org`); a tile request reveals the map area on screen to the tile server,
   - free spaces in municipal car parks from Gdańsk open data (`ckan2.multimediagdansk.pl`).
 
